@@ -23,7 +23,7 @@ A prime contractor's credentials do not automatically cover a subcontractor. Che
 ## Procurement references
 
 - Consult the [current credentials page](https://itcustomsolution.com/certifications) and the issuing authority's records for applicable status, scope and expiry.
-- SBA 8(a) participation, HUBZone certification, a direct GSA MAS award and NYS MWBE status are not claimed here. An application or registration is not a certification or award.
+- ITC claims only the registrations and certifications on that page, and no direct GSA MAS award. An application or registration is not a certification or award.
 - Insurance coverage, limits, endorsements and certificates must be verified for the engagement. This README makes no coverage or certificate-delivery SLA commitment.
 
 ## Public documents
